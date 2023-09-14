@@ -1,7 +1,7 @@
 **June 9:**
 * First meeting: Discussed project idea -> measuring the training accuracy of large language models as a function of N (the context length) and the depth of concepts that are embedded in the context.
 * Ideas: 
-  * run experiments to see how accuracy changes based on input length and depth
+  * run experiments to see how accuracy changes based on input length and depth.
   * given a concept, is there anything in the network that 'makes it happen'.
   * pick a few concepts and see how good they are.
   * notion of model producing a concept vs fact.
@@ -15,8 +15,9 @@ Next steps:
 * The big idea of the project is to measure training accuracy of large language models as a function of N (the context length) and the depth of concepts that are embedded in the context.
 * First, leave concepts out of the picture – will come back to it later.
 * Always, ask what has been have learned when data / results are produced.
-  * LLAMA 2: Open Foundation and Fine-Tuned Chat Models, talks about training data used
-  * A Theory of Concepts in Large Language Models
+* Resources to look at:
+  * _LLAMA 2: Open Foundation and Fine-Tuned Chat Models, talks about training data used_
+  * _A Theory of Concepts in Large Language Models_
   * GPT4ALL
 
 Next steps:
