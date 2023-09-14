@@ -1,4 +1,5 @@
-**June 9:**
+<details><summary>Jun 9</summary>
+
 * First meeting: Discussed project idea -> measuring the training accuracy of large language models as a function of N (the context length) and the depth of concepts that are embedded in the context.
 * Ideas: 
   * run experiments to see how accuracy changes based on input length and depth.
@@ -9,8 +10,10 @@
 Next steps:
 - [x] Look at ECE1786 (Creative Applications of Natural Language Processing).
 - [x] Read paper: _Concepts Versus Facts: The Best of Both Worlds_
+</details>
 
-**Sep 13:**
+<details><summary>Sep 13</summary>
+
 * First meeting of the year: Discussed project direction and initial steps.
 * The big idea of the project is to measure training accuracy of large language models as a function of N (the context length) and the depth of concepts that are embedded in the context.
 * First, leave concepts out of the picture – will come back to it later.
@@ -27,4 +30,5 @@ Next steps:
   a. Feed in one word and see if the next word GPT predicts is the same as the one in the dataset. In this simple experiment, if they are the same then it counts as accurate.
   b. Then feed it two words and check for accuracy.
   c. Continue doing this for various context lengths to determine the accuracy as a function of the context length. 
-    * Things to think about: asking GPT to predict only one next token may not work (maybe need to ask for two, three, etc. and throw away anything after a space), which value to use for the temperature parameter
+    * Things to think about: asking GPT to predict only one next token may not work (maybe need to ask for ~two-three and throw away anything after a space), which value to use for the temperature parameter
+</details>
