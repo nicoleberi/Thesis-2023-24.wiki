@@ -10,12 +10,11 @@ Next steps:
 - [x] Look at ECE1786 (Creative Applications of Natural Language Processing).
 - [x] Read paper: _Concepts Versus Facts: The Best of Both Worlds_
 
-**Sep 13**
+**Sep 13:**
 * First meeting of the year: Discussed project direction and initial steps.
 * The big idea of the project is to measure training accuracy of large language models as a function of N (the context length) and the depth of concepts that are embedded in the context.
 * First, leave concepts out of the picture – will come back to it later.
-* Always, ask what you have learned when you produce some data / results.
-* Resources to look at:
+* Always, ask what has been have learned when data / results are produced.
   * LLAMA 2: Open Foundation and Fine-Tuned Chat Models, talks about training data used
   * A Theory of Concepts in Large Language Models
   * GPT4ALL
@@ -24,7 +23,7 @@ Next steps:
 - [ ] Read literature on the topic of how to create / find a dataset.
 - [ ] Find a dataset of text written by humans. The dataset should be similar to what is used for OpenAI.
 - [ ] Measure GPTs accuracy of predicting the next word.
-  a. Feed in one word and see if the next word GPT predict is the same of the one in the dataset. In this simple experiment, if they are the same then it counts as accurate.
+  a. Feed in one word and see if the next word GPT predicts is the same as the one in the dataset. In this simple experiment, if they are the same then it counts as accurate.
   b. Then feed it two words and check for accuracy.
-  c. Continue doing this for various context lengths to determine the accuracy as the function of the context length. 
+  c. Continue doing this for various context lengths to determine the accuracy as a function of the context length. 
     * Things to think about: asking GPT to predict only one next token may not work (maybe need to ask for two, three, etc. and throw away anything after a space), which value to use for the temperature parameter
