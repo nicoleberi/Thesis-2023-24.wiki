@@ -27,8 +27,11 @@ Next steps:
 - [ ] Read literature on the topic of how to create / find a dataset.
 - [ ] Find a dataset of text written by humans. The dataset should be similar to what is used for OpenAI.
 - [ ] Measure GPTs accuracy of predicting the next word.
+
   a. Feed in one word and see if the next word GPT predicts is the same as the one in the dataset. In this simple experiment, if they are the same then it counts as accurate.
+
   b. Then feed it two words and check for accuracy.
+
   c. Continue doing this for various context lengths to determine the accuracy as a function of the context length. 
     * Things to think about: asking GPT to predict only one next token may not work (maybe need to ask for ~two-three and throw away anything after a space), which value to use for the temperature parameter
 </details>
