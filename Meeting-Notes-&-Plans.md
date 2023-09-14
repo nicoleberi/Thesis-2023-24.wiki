@@ -1,6 +1,6 @@
 <details><summary>Jun 9</summary>
 
-* First meeting: Discussed project idea -> measuring the training accuracy of large language models as a function of N (the context length) and the depth of concepts that are embedded in the context.
+* First meeting: Discussed project idea -> understand the accuracy of large language models as a function of N (the context length) and the depth of concepts that are embedded in the context.
 * Ideas: 
   * run experiments to see how accuracy changes based on input length and depth.
   * given a concept, is there anything in the network that 'makes it happen'? Can pick a few concepts and see how 'good' they are.
