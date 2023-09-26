@@ -14,5 +14,5 @@ Building background knowledge:
 * Researched/found options for datasets to use for measuring accuracy.
   * During this search, thought of two possible approaches (using recent data that has been created after GPTs training data date cutoff to avoid contamination versus using data present in training) => to discuss in next meeting.
   * Options include Wikipedia (Kaggle dataset, PyTorch datasets, TensorFlow datasets), arXiv (Kaggle dataset), blogs (Kaggle dataset).
-* Explored the GPT playground to understand the parameters and wrote the base/first iteration of the code for measuring accuracy of GPT as a function of the input context length.
+* Explored the GPT playground to understand the parameters and wrote the base/first iteration of the code for measuring accuracy as a function of the input context length.
 </details>
