@@ -24,9 +24,9 @@ Next steps:
   * GPT4ALL
 
 Next steps:
-- [ ] Read literature on the topic of how to create / find a dataset.
-- [ ] Find a dataset of text written by humans. The dataset should be similar to what is used for OpenAI.
-- [ ] Measure GPTs accuracy of predicting the next word for different context lengths.
+- [x] Read literature on the topic of how to create / find a dataset.
+- [x] Find a dataset of text written by humans. The dataset should be similar to what is used for OpenAI.
+- [x] Measure GPTs accuracy of predicting the next word for different context lengths.
 
   a. Feed in one word and see if the next word GPT predicts is the same as the one in the dataset. In this simple experiment, if they are the same then it counts as accurate.
 
