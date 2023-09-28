@@ -15,7 +15,7 @@ Next steps:
 <details><summary>Sep 13</summary>
 
 * First meeting of the year: Discussed project direction and initial steps.
-* The big idea of the project is to measure training accuracy of large language models as a function of N (the context length) and the depth of concepts that are embedded in the context.
+* The big idea of the project is to measure accuracy of large language models as a function of N (the context length) and the depth of concepts that are embedded in the context.
 * First, leave concepts out of the picture – will come back to it later.
 * Always, ask what has been learned when data / results are produced.
 * Resources to look at:
@@ -34,4 +34,28 @@ Next steps:
 
   c. Continue doing this for various context lengths to determine the accuracy as a function of the context length. 
     * Things to think about: asking GPT to predict only one next token may not work (maybe need to ask for ~two-three and throw away anything after a space), which value to use for the temperature parameter
+</details>
+
+<details><summary>Sep 27</summary>
+Measuring accuracy:
+
+* Regarding data to use for measuring accuracy: shouldn’t be a problem to use data that could have been present during training since the models only went through one epoch (shouldn’t be a lot of memorization)
+* Keep an eye out for unethical statements in the dataset: exclude these
+* Start with GPT-2 because it gives output probabilities: can see how close / high the probability is for the right answer (and determine the average probability for the right answers) rather than counting the number of times the right word is predicted. GPT-2 is also a good starting point to get more exposure to working with the model itself (use Google Colab).
+* Tokenization: rather than comparing the ‘next word’ output, compare the ‘next token’ output. This way, set the max_token to 1.
+  * To do this, read about byte-pair encoding.
+  * Tokenize the dataset, to compare the predicted next token to the correct next token (in dataset).
+  * Treat a sentence as one example, tokenize it, let GPT predict next token and look at probability.
+
+Proposal document:
+* Research question: Does measurements of accuracy as a function of context length and perhaps other things give us any insights as to how and why a machine that appears to understand concepts came about? Does it give us any insights about how the big ones got so smart?
+* Background: what happened with transformers (and how they are trained), GPT, concepts (look/hunt through literature/papers)
+  * For literature reviews: look at title and abstract. Decide if you want to read it, if yes then scan it first.
+  * For each paper, write a tiny summary and create latex bibliography.
+* Goals: measure accuracy and figure out what the output means.
+* Approaches and methods: instrument a model to measure accuracy – deal with issues of tokenization, looks for insights and ask why?
+
+Next steps:
+- [ ] Work on proposal document (read literature for background/research question, goals & objectives, approaches & methods)
+- [Depending on the amount of time left after finishing the proposal] -> the next technical step is to continue with accuracy measurement using GPT-2 as explained above (start with getting familiar with GPT-2 and tokenization)
 </details>
