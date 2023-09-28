@@ -16,6 +16,6 @@ Building background knowledge:
   * Options include Wikipedia (Kaggle dataset, PyTorch datasets, TensorFlow datasets), arXiv (Kaggle dataset), blogs (Kaggle dataset).
 * Explored the GPT playground to understand the parameters and wrote the base/first iteration of the code for measuring accuracy as a function of the input context length.
   * temperature set to zero for now (more consistency)
-  * max_tokens definitely needs to be greater than 1 (between 3-5 and strip off everything after white space) due to tokenization. Another approach could be to ask GPT to only generate one word in the prompt.
+  * to get a full word as output, max_tokens definitely needs to be greater than 1 (between 3-5 and strip off everything after white space) due to tokenization
   * Results (accuracies) are saved in JSON.
 </details>
