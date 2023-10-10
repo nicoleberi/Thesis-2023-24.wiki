@@ -56,6 +56,6 @@ Proposal document:
 * Approaches and methods: instrument a model to measure accuracy – deal with issues of tokenization, looks for insights and ask why?
 
 Next steps:
-- [ ] Work on proposal document (read literature for background/research question, goals & objectives, approaches & methods)
-- [ ] Depending on the amount of time left after finishing the proposal -> the next technical step is to continue with accuracy measurement using GPT-2 as explained above (start with getting familiar with GPT-2 and tokenization)
+- [x] Work on proposal document (read literature for background/research question, goals & objectives, approaches & methods)
+- [x] Depending on the amount of time left after finishing the proposal -> the next technical step is to continue with accuracy measurement using GPT-2 as explained above (start with getting familiar with GPT-2 and tokenization)
 </details>
