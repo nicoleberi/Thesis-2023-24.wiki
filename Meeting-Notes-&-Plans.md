@@ -59,3 +59,22 @@ Next steps:
 - [x] Work on proposal document (read literature for background/research question, goals & objectives, approaches & methods)
 - [x] Depending on the amount of time left after finishing the proposal -> the next technical step is to continue with accuracy measurement using GPT-2 as explained above (start with getting familiar with GPT-2 and tokenization)
 </details>
+
+<details><summary>Oct 11</summary>
+
+* Use accuracy (1 for correct next token and 0 for incorrect next token) since can't convert probability to accuracy and newer versions don't output probabilities.
+* For this, can use different methods to select the next word from the probabilities:
+  * Greedy method.
+  * Sampling -> here there are two parameters to play with (temperature and top p).
+* It is better to use longer examples because of the noise in the data.
+  * For example, some words are very likely to come together (etc. pairs of words that are very likely to be beside each other) so the accuracy for them will be higher (noise).
+* An idea for concepts: given an input that has a sequence of concepts, can the model identify or detect (or come up with) the next concept (measuring if concept comes out given a sequence of concepts as input) -> “Can the model predict concepts later on given input with concepts?”
+  * Can even use GPT-4 to list the concepts in the input sequence or use NLP techniques such as BERT score.
+
+Next steps:
+- [ ] Measure the token accuracy with different selection methods: greedy and sampling with a few different temperature and top p settings.
+- [ ] Measure the token accuracy as a function of GPT-2 sizes (definitely try the smallest and largest versions - does the accuracy get much worse with the smallest version?).
+  * Later on, can try with GPT-3.5 or GPT-4 to see the trend.
+- [ ] Create a dataset of about 100 examples where each example has length of about a 1000 for the experiments.
+  * Also important to look at single examples when does analysis.
+</details>
