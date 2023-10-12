@@ -76,5 +76,5 @@ Next steps:
 - [ ] Measure the token accuracy as a function of GPT-2 sizes (definitely try the smallest and largest versions - does the accuracy get much worse with the smallest version?).
   * Later on, can try with GPT-3.5 or GPT-4 to see the trend.
 - [ ] Create a dataset of about 100 examples where each example has length of about a 1000 for the experiments.
-  * Also important to look at single examples when does analysis.
+  * Also important to look at single examples when doing analysis.
 </details>
