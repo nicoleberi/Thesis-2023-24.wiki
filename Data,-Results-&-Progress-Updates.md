@@ -5,7 +5,7 @@ Building background knowledge:
 * Read paper: _Concepts Versus Facts: The Best of Both Worlds._
 </details>
 
-<details><summary>Sep 13 - Sep 26</summary>
+<details><summary>Sep 13 - Sep 27</summary>
 
 * Started with reading literature.
   * _Theory of Concepts_
@@ -20,7 +20,7 @@ Building background knowledge:
   * Results (accuracies) are saved in JSON.
 </details>
 
-<details><summary>Sep 27 - Oct 10</summary>
+<details><summary>Sep 27 - Oct 11</summary>
 
 * Worked on the proposal document.
   * Looking for / reading literature as described in the proposal for the background.
@@ -36,3 +36,19 @@ Building background knowledge:
     * The above results can be seen in the measuring_accuracy_gpt2.ipynb file. For single examples, the breakdown of the context and the probability of the next correct token along with a plot of the probabilities as a function of the context length can be seen. For multiple examples, a plot is constructed showing the average probability as a function of the context length with a colour bar indicating how many examples had that context length.
     * Playing around with some examples and looking at the results, it seems that with little context, the model doesn't do well but it can also struggle with too much context. The next step would be to test this on a large number of examples to get a more confident analysis.
 </details>
+
+<details><summary>Oct 11 - Oct 25</summary>
+
+* Looking for a suitable and usable dataset to use for testing the accuracy (long text of good quality and that doesn't require lots of knowledge in a specific domain - etc. scientific articles).
+  * Settled on the dataset of Wikipedia articles (includes only articles classified as "good"): https://www.kaggle.com/datasets/jacksoncrow/wikipedia-multimodal-dataset-of-good-articles
+
+* To measure accuracy at various context lengths, can use one long example to generate many inputs at different context lengths. I created a list of context lengths that I think are meaningful: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 50, 75, 100, 150, 200, 250, 300, 350, 400, 500, 700, 1000] since using every context length from 1 to 1000 takes a very long time. I think using some scale like this will still show the patterns.
+
+* Wrote the code to measure the accuracy (1 if the correct token is generated, 0 if incorrect) at the context lengths mentioned above. For each context length, I randomly select a context within the whole snippet of text 50 times. This means that there are 50 examples (inputs) for each context length leading to 50 accuracy estimates for each context length. This method allows to specify the model to use and the selection method (etc. greedy or sampling with some temperature and top-p parameter). The results are saved in a file (including context length, start index of the input within the text snippet and accuracy) and they are plotted to visualize accuracy as a function of context length. Code is in measuring_accuracy_gpt2.ipynb.
+
+* Started testing different experiments for 50 examples coming from the "Aloe Vera" Wikipedia page:
+  * 50 examples with GPT-2 (small) and greedy selection
+  * 50 examples with GPT-2 (small) and sampling selection (temperature = 0.5, top-p = 0.7)
+  * 50 examples with GPT-2 (small) and sampling selection (temperature = 1, top-p=0.7)
+
+So far, the greedy algorithm seems to be doing well (better) while the method with increased temperature is getting lower accuracy. This is expected as temperature increases creativity which decreases the accuracy of prediction relative to the ground truth.
