@@ -24,9 +24,9 @@ Next steps:
   * GPT4ALL
 
 Next steps:
-- [x] Read literature on the topic of how to create / find a dataset.
-- [x] Find a dataset of text written by humans. The dataset should be similar to what is used for OpenAI.
-- [x] Measure GPTs accuracy of predicting the next word for different context lengths.
+* Read literature on the topic of how to create / find a dataset.
+* Find a dataset of text written by humans. The dataset should be similar to what is used for OpenAI.
+* Measure GPTs accuracy of predicting the next word for different context lengths.
 
   a. Feed in one word and see if the next word GPT predicts is the same as the one in the dataset. In this simple experiment, if they are the same then it counts as accurate.
 
@@ -56,8 +56,8 @@ Proposal document:
 * Approaches and methods: instrument a model to measure accuracy – deal with issues of tokenization, looks for insights and ask why?
 
 Next steps:
-- [x] Work on proposal document (read literature for background/research question, goals & objectives, approaches & methods)
-- [x] Depending on the amount of time left after finishing the proposal -> the next technical step is to continue with accuracy measurement using GPT-2 as explained above (start with getting familiar with GPT-2 and tokenization)
+* Work on proposal document (read literature for background/research question, goals & objectives, approaches & methods)
+* Depending on the amount of time left after finishing the proposal -> the next technical step is to continue with accuracy measurement using GPT-2 as explained above (start with getting familiar with GPT-2 and tokenization)
 </details>
 
 <details><summary>Oct 11</summary>
@@ -72,9 +72,9 @@ Next steps:
   * Can even use GPT-4 to list the concepts in the input sequence or use NLP techniques such as BERT score.
 
 Next steps:
-- [ ] Measure the token accuracy with different selection methods: greedy and sampling with a few different temperature and top p settings.
-- [ ] Measure the token accuracy as a function of GPT-2 sizes (definitely try the smallest and largest versions - does the accuracy get much worse with the smallest version?).
+* Measure the token accuracy with different selection methods: greedy and sampling with a few different temperature and top p settings.
+* Measure the token accuracy as a function of GPT-2 sizes (definitely try the smallest and largest versions - does the accuracy get much worse with the smallest version?).
   * Later on, can try with GPT-3.5 or GPT-4 to see the trend.
-- [ ] Create a dataset of about 100 examples where each example has length of about a 1000 for the experiments.
+* Create a dataset of about 100 examples where each example has length of about a 1000 for the experiments.
   * Also important to look at single examples when doing analysis.
 </details>
