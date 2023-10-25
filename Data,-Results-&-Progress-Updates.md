@@ -50,5 +50,6 @@ Building background knowledge:
   * 50 examples with GPT-2 (small) and greedy selection
   * 50 examples with GPT-2 (small) and sampling selection (temperature = 0.5, top-p = 0.7)
   * 50 examples with GPT-2 (small) and sampling selection (temperature = 1, top-p=0.7)
+  * 50 examples with GPT-2 (X-Large) and greedy selection (this was tested for a maximum context length of 300 due to the long running time).
 
-So far, the greedy algorithm seems to be doing well (better) while the method with increased temperature is getting lower accuracy. This is expected as temperature increases creativity which decreases the accuracy of prediction relative to the ground truth.
+So far, between the GPT-2 small models, the greedy algorithm seems to be doing well (better) while the method with increased temperature is getting lower accuracy. This is expected as temperature increases creativity which decreases the accuracy of prediction relative to the ground truth. The GPT-2 X-Large model seems to better than the other settings.
