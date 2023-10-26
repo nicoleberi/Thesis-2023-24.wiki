@@ -78,3 +78,24 @@ Next steps:
 * Create a dataset of about 100 examples where each example has length of about a 1000 for the experiments.
   * Also important to look at single examples when doing analysis.
 </details>
+
+<details><summary>Oct 25</summary>
+
+* Want to use the greedy selection method since we are just predicting one token and testing accuracy so don’t need to run anymore sampling experiments.
+* Fit a line to the datapoints to look at the trend. Maybe the data will be smoothed out with more examples.
+* Look at all possible tokens that could be predicted by the model.
+* To speed up: batching and use GPU.
+* Start at the beginning of a section or sentence that has growing complexity for each example.
+* Potentially can use two different types of dataset:
+  * Dataset of simple English that isn’t technically complex (similar to now)
+  * Dataset that is technically complex. For example, dataset on dental surgery.
+* When concepts come into play in this work, we want to measure accuracy as a function of different input contexts (higher level concepts). Does the accuracy change? How do we know level of a concept? (Only know level of a concept qualitatively)
+* Can use GPT to create a dataset. Ask it a concept and the generated text can be used as a dataset.
+
+Next steps:
+* Figure out how to speed it up by batching and using GPU.
+* Try on more examples.
+  * Fit a line to see the trend. Does it smooth out?
+* Try different models.
+
+</details>
