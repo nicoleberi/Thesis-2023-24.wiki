@@ -94,8 +94,9 @@ Next steps:
 
 Next steps:
 * Figure out how to speed it up by batching and using GPU.
-* Try on more examples.
-  * Fit a line to see the trend. Does it smooth out?
+* Use dataset of different different articles.
+  * Try on more examples. Does it smooth out?
+  * Fit a line to see the trend.
 * Try different models.
 
 </details>
