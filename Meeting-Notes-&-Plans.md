@@ -100,3 +100,28 @@ Next steps:
 * Try different models.
 
 </details>
+
+<details><summary>Nov 8</summary>
+
+* Thinking about if the results make sense?
+  * Explain it logically.
+  * Maybe explain it mathematically (can a proof be written that explains the shapes of the curves)?
+    * Equation for the likelihood of getting the next word right.
+    * Can have a few intuitive parameters such as the position (context length) and the vocabulary: after 1st word is predicted, the number of possible next words decreases and after the 2nd word is predicted, the possible next words decreases even more. A parameter could also be the rate of decline of the number of possible words given the context words. -> Equation for the probability as a function of the parameters. 
+* There can always be perfectly reasonable alternatives (etc. other tokens) that the model chooses to predict.
+* Can make a model that could come up with a smooth version of the trend (playing with statistics).
+* Can also measure accuracy for top 2, top 3 and top 4 for GPT-2. Right now checking top 1 but can see if the correct token is in the top 3 most probable words.
+* Interesting to see curve of GPT-3.5 and GPT-4.
+* Good to clean up the dataset by hand (make sure there are no unnecessary tokens).
+* Concepts: creation of concepts - given input concept, output the concept.
+  * Measure by hand or build GPT-4 classifier that says if the concepts match (etc. given input and output concepts – “are these things the same?”).
+  * Start with measuring by hand.
+
+Next steps:
+* Thinking about the data and what it means in terms of predictions.
+  * Explain curves logically and maybe mathematically.
+* Add examples to the dataset (have 100 examples in total) and clean the dataset.
+* Try top 2, top 3 and top 4 accuracy measurements.
+* Try GPT-3.5 and GPT-4.
+
+</details>
