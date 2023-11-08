@@ -65,12 +65,12 @@ So far, between the GPT-2 small models, the greedy algorithm seems to be doing w
   * Each example is 1000 tokens.
 
 * Running experiments, plotting and analyzing: the code and plots can be seen in the measuring_accuracy.ipynb notebook.
-  * GPT-2 small vs xl-large starting with 49 examples.
+  * GPT-2 small vs extra large starting with 49 examples.
   * Adding more context length points (making predictions at more context lengths).
   * Adding more examples (going to 75 examples)
 
 * Current observations:
-  * GPT-2 xl-large continuously performs better than GPT-2 small.
+  * GPT-2 extra large continuously performs better than GPT-2 small.
   * Adding more examples makes the plot slightly smoother.
   * The trend over all experiments tends to first increase quickly and then plateaus as context length increases (and sometimes slightly decreases at very high context lengths). This trend makes sense as it seems that at the beginning of an example, changes in the context length (etc. changes between 1 and 5) will significantly impact the ability of the model to predict correctly. With medium t0 large context lengths, it seems that differences will not significantly change the performance. It also seems that with a very large context, it might be harder for the model to predict correctly since there is a lot of information built up in the context.
 </details>
