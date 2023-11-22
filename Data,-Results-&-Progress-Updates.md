@@ -80,7 +80,7 @@ So far, between the GPT-2 small models, the greedy algorithm seems to be doing w
 * Increase the number of dataset examples to a total of 100.
 * Start cleaning/preprocessing the dataset.
   * Look closer at the data to understand it.
-  * The original dataset contains information about images and their captions: I removed this using Regex.
+  * The original dataset contains information about images and their captions: I removed this using Regex. This made the curve slightly smoother.
 * Ran the GPT-2 small and GPT-2 x-large on the new dataset.
   * The average accuracy trend is similar to the one above. It is interesting that there are still big peaks/drops in the average accuracy. I started checking the individual tokens at the peak/drop context lengths however it is hard to tell from this.
   * I think that plotting/getting a sense of the confidence of predictions at various context lengths would be insightful.
