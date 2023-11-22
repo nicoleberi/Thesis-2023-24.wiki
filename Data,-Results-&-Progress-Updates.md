@@ -72,5 +72,28 @@ So far, between the GPT-2 small models, the greedy algorithm seems to be doing w
 * Current observations:
   * GPT-2 extra large continuously performs better than GPT-2 small.
   * Adding more examples makes the plot slightly smoother.
-  * The trend over all experiments tends to first increase quickly and then plateaus as context length increases (and sometimes slightly decreases at very high context lengths). This trend makes sense as it seems that at the beginning of an example, changes in the context length (etc. changes between 1 and 5) will significantly impact the ability of the model to predict correctly. With medium t0 large context lengths, it seems that differences will not significantly change the performance. It also seems that with a very large context, it might be harder for the model to predict correctly since there is a lot of information built up in the context.
+  * The trend over all experiments tends to first increase quickly and then plateaus as context length increases (and sometimes slightly decreases at very high context lengths). This trend makes sense as it seems that at the beginning of an example, changes in the context length (etc. changes between 1 and 5) will significantly impact the ability of the model to predict correctly. With medium to large context lengths, it seems that differences will not significantly change the performance. It also seems that with a very large context, it might be harder for the model to predict correctly since there is a lot of information built up in the context.
+</details>
+
+<details><summary>Nov 8 - Nov 22</summary>
+
+* Increase the number of dataset examples to a total of 100.
+* Start cleaning/preprocessing the dataset.
+  * Look closer at the data to understand it.
+  * The original dataset contains information about images and their captions: I removed this using Regex.
+* Ran the GPT-2 small and GPT-2 x-large on the new dataset.
+  * The average accuracy trend is similar to the one above. It is interesting that there are still big peaks/drops in the average accuracy. I started checking the individual tokens at the peak/drop context lengths however it is hard to tell from this.
+  * I think that plotting/getting a sense of the confidence of predictions at various context lengths would be insightful.
+* Modified the code to be able to retrieve top x tokens based on probability and then measure accuracy (retrieve the top x tokens with the highest probability and see if they contain the right token).
+  * Experimented with top 2, top 3, top 4.
+  * Results are as expected: increasing x, increases the average accuracy. The interesting observation is that the peaks/drops in accuracy are consistent in the various top x settings but the magnitude of them does decrease with increasing x.
+* Understanding of results - logically:
+  * Steep increase, rate of increase slightly decreases, plateaus, maybe slightly decreases
+  * At small context lengths (at the beginning of the trend): The number of tokens in the context length really matters (each additional token really helps the model). This makes sense since the model needs context in order to predict correctly (etc. "The" vs "The cat").
+  * Then the rate of increase begins to slowly decrease. This makes sense since after the model has gotten the initial context and what the article is about, it is able to predict more accurately and each new token is not as important.
+  * The the average accuracy plateaus (etc. having a 100 tokens vs 400 tokens does not really matter). This also makes sense since the model understands the what the article is about and more or less of the language style. Therefore, adding more tokens to the context length does not really change the results.
+  * Then it looks like the curve slightly decreases (maybe this is just noise): this might be because the model is receiving way to much information and it is very hard for it to predict - this is an understandable behavior in humans.
+* Understanding of results - mathematically:
+  * The first step can be to look at confidence probabilities as mentioned above. Maybe the curve could be modelled as piecewise linear, log (under the assumption that the trend doesn't start decreasing), sigmoid.
+
 </details>
