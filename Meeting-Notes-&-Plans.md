@@ -125,3 +125,22 @@ Next steps:
 * Try GPT-3.5 and GPT-4.
 
 </details>
+
+<details><summary>Nov 22</summary>
+
+* Data cleaning/preprocessing:
+  * Continue doing a bit more preprocessing (scanning the data + RegEx)
+* Interesting observation that the lines are tracking each other.
+* Add in error checking using assert statements and checks such as ensuring the probabilities sum to one.
+* Get more data points (more context lengths).
+  * Can zoom into a certain area and get more points there.
+  * Does it become more jaggy?
+
+Next steps:
+1. Continue to clean the data.
+2. Try more context lengths.
+3. Add in error checking.
+4. Mathematical explanation: thinking about a model that has few parameters that exhibit the behavior of the curve.
+5. Try GPT-3.5
+
+</details>
