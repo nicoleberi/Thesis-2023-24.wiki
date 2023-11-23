@@ -94,6 +94,6 @@ So far, between the GPT-2 small models, the greedy algorithm seems to be doing w
   * The average accuracy plateaus (etc. having a 100 tokens vs 400 tokens does not really matter). This also makes sense since the model understands the what the article is about and more or less of the language style. Therefore, adding more tokens to the context length does not really change the results.
   * Then it looks like the curve slightly decreases (maybe this is just noise): this might be because the model is receiving way to much information and it is very hard for it to predict - this is an understandable behavior in humans.
 * Understanding of results - mathematically:
-  * The first step can be to look at confidence probabilities as mentioned above. Maybe the curve could be modelled as piecewise linear, log (under the assumption that the trend doesn't start decreasing), sigmoid.
+  * The first step can be to look at probabilities as mentioned above. Maybe the curve could be modelled as piecewise linear, log (under the assumption that the trend doesn't start decreasing), sigmoid.
 
 </details>
