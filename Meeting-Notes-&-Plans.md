@@ -144,3 +144,17 @@ Next steps:
 5. Try GPT-3.5
 
 </details>
+
+<details><summary>Dec 6</summary>
+
+* Discussion of interim report and literature review
+  * Past work on accuracy measurements
+  * Level of concepts (hierarchical knowledge representation)
+  * Datasets of question answering - do any of them characterize the questions based on complexity? How the model is able to answer the questions when the complexity is ramped up?
+  * Look for papers that help craft such a dataset (hierarchy).
+  * Measure the accuracy as a function of the level of the concept expressed in the context.
+
+Next steps:
+1. Literature review and interim report.
+
+</details>
