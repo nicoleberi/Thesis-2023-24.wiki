@@ -97,3 +97,10 @@ So far, between the GPT-2 small models, the greedy algorithm seems to be doing w
   * The first step can be to look at probabilities as mentioned above. Maybe the curve could be modelled as piecewise linear, log (under the assumption that the trend doesn't start decreasing), sigmoid.
 
 </details>
+
+<details><summary>Nov 22 - Jan 10</summary>
+
+* Literature review on prior accuracy measurements, potential datasets.
+* Exploration of current dataset and cleaning methods, exploration of other datasets to use and error checking.
+* Writing interim report.
+</details>
