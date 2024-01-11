@@ -158,3 +158,14 @@ Next steps:
 1. Literature review and interim report.
 
 </details>
+
+<details><summary>Jan 10</summary>
+
+* Continue with the same dataset for accuracy measurements as a function of context lengths (use GPT-3.5 and GPT-4)
+* Can start with a simple question-answering dataset with two complexity levels for accuracy measurements as a function of concepts.
+
+Next steps:
+1. Interim report.
+2. Continue accuracy measurements as a function of context length (GPT-3.5 and GPT-4).
+3. Start concept exploration.
+</details>
