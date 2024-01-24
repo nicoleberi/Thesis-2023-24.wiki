@@ -101,6 +101,14 @@ So far, between the GPT-2 small models, the greedy algorithm seems to be doing w
 <details><summary>Nov 22 - Jan 10</summary>
 
 * Literature review on prior accuracy measurements, potential datasets.
-* Exploration of current dataset and cleaning methods, exploration of other datasets to use and error checking.
+* Exploration of current dataset and cleaning methods, exploration of other datasets to use and error checking for accuracy measurement code.
 * Writing interim report.
+</details>
+
+<details><summary>Jan 10 - Jan 24</summary>
+
+* Writing interim report.
+* Working on accuracy measurement as a function of context length using GPT-3.5.
+  * I have written the code for this however since the tokenizers for newer GPT models are not available, cannot directly compare the next token as was done for GPT-2.
+  * Experimented with tiktoken library although it looks like the tokens do not fully agree. Another possible way to measure the accuracy would be to predict the new few tokens and then compare the next word by splitting at a whitespace.
 </details>
