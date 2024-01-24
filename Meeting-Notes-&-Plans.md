@@ -169,3 +169,14 @@ Next steps:
 2. Continue accuracy measurements as a function of context length (GPT-3.5 and GPT-4).
 3. Start concept exploration.
 </details>
+
+<details><summary>Jan 24</summary>
+
+* Investigate tokenization of GPT-3.5 and GPT-4 using tiktoken or other possible engineering solutions to match the tokenization as much as possible. 
+* If tokenization is not possible, switch to next word instead of next token comparisons explained below.
+
+Next steps:
+1. Investigate results of tokenizer or other possible solutions to tokenization for GPT-3.5 and GPT-4. 
+2. If the tokenization approach is not possible, move to next 'word' comparisons. To do this, predict the next 10 tokens using GPT and split the result at whitespace. Take the first chunk of text before the whitespace as the predicted word and check if it is correct.
+
+</details>
