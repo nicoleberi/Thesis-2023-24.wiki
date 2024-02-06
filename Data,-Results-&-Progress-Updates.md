@@ -112,3 +112,16 @@ So far, between the GPT-2 small models, the greedy algorithm seems to be doing w
   * I have written the code for this however since the tokenizers for newer GPT models are not available, cannot directly compare the next token as was done for GPT-2.
   * Experimented with tiktoken library although it looks like the tokens do not fully agree. Another possible way to measure the accuracy would be to predict the new few tokens and then compare the next word by splitting at a whitespace.
 </details>
+
+<details><summary>Jan 24 - Feb 7</summary>
+
+* Explore the tiktoken library for tokenization of data for GPT-3.5 and GPT-4.
+  * Compared the results to the tokenizer tool available here: https://platform.openai.com/tokenizer
+  * Results seem the same.
+* I started to investigate the results from last time and several GPT responses to various texts and what I noticed is that tiktoken tokenizes characters along with whitespaces (one token includes characters and a whitespace), however the results from the GPT API call do not include single tokens with characters and whitespace.
+  * For this, there is the simple solution of stripping the 'correct token' from the ground truth dataset of leading and trailing whitespaces when comparing the GPT output.
+* Since these results seemed promising, I tried out the accuracy measurement for GPT-3.5 (stripping whitespaces for the ground truth tokens) for all 33 context lengths for three different Wikipedia articles.
+  * The accuracies were non-zero but not very high. As a sanity check, I compared the results/outputs with the predictions that GPT-2 small makes on these examples. Surprisingly, GPT-2 small did better on 2 of the 3 articles.
+  * I looked more closely at the predictions that GPT-3.5 was making and it seems that it is unable to predict the correct token when the context length is very small, however GPT-2 small does predict it.
+
+</details>
