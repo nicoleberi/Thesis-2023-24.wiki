@@ -180,3 +180,15 @@ Next steps:
 2. If the tokenization approach is not possible, move to next 'word' comparisons. To do this, predict the next 10 tokens using GPT and split the result at whitespace. Take the first chunk of text before the whitespace as the predicted word and check if it is correct.
 
 </details>
+
+<details><summary>Feb 7</summary>
+
+* Do a few sanity checks such as checking what the output is if you predict a few tokens rather than just one or varying the temperature.
+* In terms of concept work, define the objective to be measuring accuracy as a function of complexity.
+
+Next steps:
+1. Do a few sanity checks and then measure the accuracy as a function of context length for all examples using GPT-3.5.
+2. Possibly repeat measurements with GPT-4.
+3. Measure accuracy as a function of complexity by either creating a small dataset or using an existing QA dataset.
+
+</details>
