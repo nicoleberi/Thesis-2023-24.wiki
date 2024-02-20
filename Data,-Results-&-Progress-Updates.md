@@ -125,3 +125,15 @@ So far, between the GPT-2 small models, the greedy algorithm seems to be doing w
   * I looked more closely at the predictions that GPT-3.5 was making and it seems that it is unable to predict the correct token when the context length is very small, however GPT-2 small does predict it.
 
 </details>
+
+<details><summary>Feb 7 - Feb 21</summary>
+
+* Conducted a few sanity checks that were discussed last time.
+* Discovered the ability to retrieve top 1, top 2, top 3, top 4 and top 5 predictions along with log probabilities for GPT-3.5 using the API - altered the code to be able to measure and report top-p predictions for GPT-3.5.
+* Measured accuracy as a function of context length for all 100 examples using GPT-3.5 for top 1, top 2, top 3, top 4 and top 5 token predictions.
+* Plotted the results and compared them to GPT-2 small and x-large models.
+  * With regards to GPT-3.5, it follows a similar trend to the older versions and accuracy increases as expected for higher p values in top-p experiments.
+  * In comparison to GPT-2, GPT-3.5 mostly performs better, however there are some instances, especially at large context lengths where GPT-2 outperforms it.
+* Looked deeper at potential datasets that could be used for accuracy as a function of complexity.
+
+</details>
