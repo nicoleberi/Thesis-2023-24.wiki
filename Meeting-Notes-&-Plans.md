@@ -192,3 +192,22 @@ Next steps:
 3. Measure accuracy as a function of complexity by either creating a small dataset or using an existing QA dataset.
 
 </details>
+
+<details><summary>Feb 21</summary>
+
+* Investigate certain context lengths by doing manual checks of predictions.
+* Clean up the data to validate plots.
+* Measure accuracy at a few more context lengths where there are interesting results.
+* It could be interesting to compute average accuracy per example to compare the difficulty level of text.
+* Focus on accuracy as a function of context length. A possible way to start work on accuracy as a function of concepts/complexity could be to do a few average accuracy measurements on an easy text versus a hard text but this is a stretch goal.
+
+Next steps:
+1. Do a few manual checks / manual analysis (etc. look at what happens at context lengths that have low accuracy and at the predictions that are wrong).
+2. Clean up the data, especially when there is links at the end of the texts (go through the data and remove anything past a certain point, replacing shorter articles).
+3. Add more context lengths (at interesting parts).
+4. Rerun experiments and then run GPT-4.
+5. Spend a bit of time thinking about what the curves mean.
+6. Look at average accuracy for each example to compare difficulties of text.
+7. As a stretch goal, for accuracy as a function of complexity - can take a few examples from easy vs hard texts (children's books vs advanced philosophy) and compute average accuracy.
+
+</details>
