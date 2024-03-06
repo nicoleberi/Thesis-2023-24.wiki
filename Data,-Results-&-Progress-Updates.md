@@ -137,3 +137,13 @@ So far, between the GPT-2 small models, the greedy algorithm seems to be doing w
 * Looked deeper at potential datasets that could be used for accuracy as a function of complexity.
 
 </details>
+
+<details><summary>Feb 21 - Mar 6</summary>
+
+* Investigation of GPT-3.5 results.
+* Cleaning and preprocessing of data.
+* Adding code to compute average accuracy per example to get estimates of text difficulty and compare this across different models.
+* Adding context lengths.
+* Starting to rerun experiments.
+
+</details>
