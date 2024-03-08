@@ -211,3 +211,9 @@ Next steps:
 7. As a stretch goal, for accuracy as a function of complexity - can take a few examples from easy vs hard texts (children's books vs advanced philosophy) and compute average accuracy.
 
 </details>
+
+<details><summary>Mar 6</summary>
+
+* Continuing with next steps from above.
+
+</details>
