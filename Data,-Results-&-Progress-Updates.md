@@ -147,3 +147,17 @@ So far, between the GPT-2 small models, the greedy algorithm seems to be doing w
 * Starting to rerun experiments.
 
 </details>
+
+<details><summary>Mar 6 - Mar 19</summary>
+
+* Rerunning all experiments with new changes to data and more context lengths using GPT-2 small, GPT-2 x-large and GPT-3.5.
+  * Same trend holds for both GPT-2 models and GPT-3.5 except that there is larger evidence for a slight decrease in accuracy at larger context lengths for GPT-3.5.
+  * As expected GPT-3.5 has the highest accuracy followed by GPT-2 x-large and then GPT-2 small.
+* Visualizing and analyzing results; comparison of all models for top-1 and top-5 predictions & comparison of top-1, top-2, top-3, top-4 and top-5 for each model.
+  * GPT-3.5 has smoother curves than GPT-2 small and GPT-2 x-large.
+* Measuring accuracy as a function of context length using GPT-4.
+* Investigating accuracies of individual text examples to give indication of difficulty.
+  * Sampling a few examples and looking at how the accuracies of different models compare for that specific example.
+  * Looking at agreement of models on accuracies per example.
+
+</details>
