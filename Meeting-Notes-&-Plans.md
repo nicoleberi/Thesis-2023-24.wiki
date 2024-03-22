@@ -217,3 +217,18 @@ Next steps:
 * Continuing with next steps from above.
 
 </details>
+
+<details><summary>Mar 20</summary>
+
+* Discussion of final experiments to run, plots to produce and analysis to conduct.
+* Discussion of final presentation.
+* Discussion of final thesis document.
+
+Next steps:
+1. Run both GPT-4 turbo and GPT-4.
+2. Investigate the knee in the curves (the point after the sharp increasing slope where the curve starts to plateau).
+3. Run regression on the curves after the knee to compare the slopes (especially the downward slope in GPT-3.5).
+4. Final presentation.
+5. Final document.
+
+</details>
