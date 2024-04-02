@@ -161,3 +161,12 @@ So far, between the GPT-2 small models, the greedy algorithm seems to be doing w
   * Looking at agreement of models on accuracies per example.
 
 </details>
+
+<details><summary>Mar 19 - Apr 3</summary>
+
+* Finished running experiments using GPT-4 and GPT-4 turbo.
+* Ran regression on accuracy data to analyze slopes and make comparisons.
+* Finalized all plots and results.
+* Prepared final presentation.
+
+</details>
